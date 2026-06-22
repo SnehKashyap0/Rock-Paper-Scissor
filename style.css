@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  box-sizing: border-box;
+}
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 50px;
+}
+.heading {
+  background-color: rgb(8, 8, 68);
+  color: white;
+  padding: 12px;
+  width: 100%;
+}
+.moves {
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.moves img {
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid transparent;
+}
+.moves img:hover {
+  cursor: pointer;
+  border: 5px solid black;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+}
+.scores {
+  display: flex;
+  width: 30%;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 40px;
+  margin: 20px;
+}
+.your-score {
+  display: flex;
+  flex-direction: column;
+}
+.computer-score {
+  display: flex;
+  flex-direction: column;
+}
+#ypoints,
+#cpoints {
+  font-size: 30px;
+}
+.winning-msg {
+  background-color: black;
+  color: white;
+  height: 40px;
+  width: 12%;
+  min-width: 200px;
+  padding: 10px 20px;
+  margin: 10px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-size: 18px;
+}
+.reset {
+  background-color: black;
+  color: white;
+  height: 20px;
+  width: 5%;
+  min-width: 70px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+.reset:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .moves img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .scores {
+    width: 80%;
+  }
+
+  .winning-msg {
+    width: 50%;
+  }
+}
+@media (max-width: 480px) {
+  .moves {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .moves img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .scores {
+    width: 100%;
+    gap: 20px;
+  }
+
+  .winning-msg {
+    width: 80%;
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+@media (max-width: 348px) {
+  main {
+    gap: 35px;
+  }
+}
